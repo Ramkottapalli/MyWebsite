@@ -1,0 +1,196 @@
+<!DOCTYPE HTML >
+<HTML lang="en">
+<HEAD>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+table, th, td {
+  border:1px solid black;
+  border-radius: 10px;
+  border-color: powderblue;
+}
+#stage1{
+width: 100%;
+padding: 10px;
+}
+#t{
+ font-size: 30px; text-align: center;margin:30px;
+}
+#p1{display:none;
+}
+#poem
+{
+background-color :powderblue;
+padding:10px;
+width:Auto;
+margin:1px;
+border:1px solid black;
+}
+
+ul{
+list-style-type: none;
+margin:0;
+padding:0;
+overflow: hidden;
+background-color: #333333;
+}
+li { float:left ;width:25% ; text-decoration:none ;}
+li a{
+display:block;
+color:white;
+padding:10px;
+text-align:center;
+text-decoration: none;
+}
+li a:hover{background-color: #111111}
+a:link {
+  color: green;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:visited {
+  color: pink;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
+body {
+  background-color: #F2F1EE; font-family:margin:0; system-ui;background-image:url( 'C:\Users\kotta\OneDrive\Pictures\img1.jpg' );}
+ h1 {
+  font-size: 80px; text-align: center;
+  }
+  h2 {font-size: 30px; letter-spacing: -1px;}
+blockquote{
+  background-color: white;
+    border-radius:20px;
+    padding: 20px 24px;
+    margin: 16px 0;
+    font-size: 20px;
+  }
+  mark{background-color: #FFE8D6;}
+th,td:hover{background-color: #b4c7ee
+}
+
+</style>
+<TITLE>NEW PAGE DESIGN</TITLE>
+</HEAD>
+<BODY style="text-align:left">
+<ul>
+  <li><a href="https://copilot.cloud.microsoft">Copilot</a></li>
+  <li><a href="https://www.youtube.com/">Youtube</a></li>
+  <li><a href="https://explore.microsoft.com/">Microsoft</a></li>
+  <li><a href="https://www.chrome.com/">Chrome</a></li>
+</ul>
+<H1 style="text-align:left;font-family:Calbri;font-size:300%;color:red">The Google Page here</H1><hr>
+<p1 style="color:green;font-size:300%">Click here Below to search in Google</p1><br>
+<button><a href="#mail" style="color:green;text-decoration:none">go to mail</a></button>
+<br>
+<button style="color:green;font-size:100%"> <a href="https:www.google.com" target="_parent"> Click here to Google</a> </button>
+<br>
+<a href="https://www.youtube.com/">
+<img src="C:\Users\kotta\OneDrive\Pictures\image.jpg" alt="image" width="1500" height="600"></a>
+<P1 style="color:green;font-size:300%;text-align:left">Poem :</P1>
+<div id="poem">
+<pre style="background-color:powderblue;color:Blue">
+   My Bonnie lies over the <strong>ocean.</strong>
+
+   My Bonnie lies over the <del>sea</del> <ins>Sea</ins>.
+
+   My Bonnie lies over the <mark>ocean.</mark>
+   
+   <em>Oh, bring back my Bonnie to me.</em>
+</pre>
+</div>
+ <h2>User Input</h2>
+
+    <label>Enter your name:</label>
+    <input type="text" id="username">
+
+    <button onclick="getInput()">Submit</button>
+
+<H1 style="color:red;font-size:200%;text-align:left">Reviews:</H1>
+<blockquote style="text-align:left">The Review Written by the user</blockquote>
+<p style="color:Green"><script>
+        function getInput() {
+            let name = document.getElementById("username").value;
+
+            document.getElementById("result").innerText =
+                "	User " + name;
+        }
+    </script></p>
+<p id="result"></p>
+<blockquote>The Review Written by the user</blockquote>
+<p style="color:Green"><script>
+        function getInput() {
+            let name = document.getElementById("username").value;
+
+            document.getElementById("result").innerText =
+                "User " + name;
+        }
+    </script></p>
+<p id="result"></p>
+<button id="mail"><a href="mailto:kottapalliram123@gmail.com">Send email</a></button>
+<button onclick="document.location='https://copilot.cloud.microsoft/chat/'">Copilot</button>
+
+<picture style="width:600px;">
+  <source media="(min-width: 200px)" srcset="C:\Users\kotta\OneDrive\Pictures\img1.jpg">
+  <source media="(min-width: 500px)" srcset="C:\Users\kotta\OneDrive\Pictures\img2.jpg">
+  <img src="C:\Users\kotta\OneDrive\Pictures\img3.jpg" style="width:auto;">
+</picture>
+
+<table>
+  <caption style="text-align:left">User details: </caption>
+<tr>
+<th>Name</th>
+<th>Contact</th>
+<th>Country</th>
+</tr>
+<tr>
+<td>Ram k</td>
+<td>7995158736</td>
+<td>India</td>
+</tr>
+<tr>
+<td>Simons</td>
+<td>7995158736</td>
+<td>India</td>
+</tr>
+</table>
+<div id="stage1" style="display:flex;border:10px;background-color:powderblue;">
+<p style="font-weight:Bold;color:;font-size:30px;">Product Planning Stages: &nbsp;</p>
+<div  style="font-weight:Bold;background-color:gray;">
+<a href="https://youtu.be/MHvrzITFJ4M?si=eQWQGsbg0JfpTK-a" ><h1 id="t">Planning</h1></a>
+<p1 id="p1">Idea Implentation and discussion stage </p1>
+</div>
+<div style="font-weight:Bold;background-color:#FFF4A3;">
+<a href="https://www.youtube.com/watch?v=IkzzeTPs2dg"><h1 id="t">Design</h1></a>
+<p1 id="p1">Idea Implentation and discussion stage</p1>
+</div>
+<div style="font-weight:Bold;background-color:#FFC0C7;">
+<a href=" https://youtu.be/h08ZI5dZVMg?si=FiTp3LBhVacU30nw" ><h1 id="t">Development</h1></a>
+<p1 id="p1">Idea Implentation and discussion stage</p1>
+</div>
+<div style="font-weight:Bold;background-color:#D9EEE1;">
+<a href="https://youtube.com/shorts/UTS6wQeYF_M?si=feEqtpBf_4-m9dY5" ><h1 id="t">testing</h1></a>
+<p1 id="p1">Idea Implentation and discussion stage</p1>
+</div>
+<div style="font-weight:Bold;background-color:#5b6711;">
+<a href="https://www.bing.com/videos/riverview/relatedvideo?q=golive+of+production+stage+youtube&mid=4C96E166BE28E63830C54C96E166BE28E63830C5&churl=&FORM=VIRE" ><h1 id="t">Go Live</h1></a>
+<p1 id="p1"> Moving to Production stage </p1>
+</div>
+
+<div>
+
+</BODY>
+</HTML>
