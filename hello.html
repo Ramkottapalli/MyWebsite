@@ -129,10 +129,16 @@ th,td:hover{background-color: #b4c7ee
 
             document.getElementById("result").innerText =
                 "	User " + name;
+          username()
+        }
+        function username() {
+        
+        document.getElementById("name1").InnerHTML=name;
         }
     </script></p>
 <p id="result"></p>
-<blockquote>The Review Written by the user</blockquote>
+<blockquote>The Review Written by the <span id="name1">user</span> </blockquote>
+
 <p style="color:Green"><script>
         function getInput() {
             let name = document.getElementById("username").value;
