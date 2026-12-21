@@ -117,16 +117,21 @@ th,td:hover{background-color: #b4c7ee
 </pre>
 </div>
  <h2>User Input</h2>
-
+<div></div>
     <label>Enter your name:</label>
     <input type="text" id="username">
 
-    <button onclick="getInput()">Submit</button>
+    <button onclick="getInput1()">Submit</button></div>
+<div>
+  <label>Enter your name:</label>
+    <input type="text" id="username">
+
+    <button onclick="getInput2()">Submit</button></div>
 
 <H1 style="color:red;font-size:200%;text-align:left">Reviews:</H1>
-<blockquote style="text-align:left">The Review Written by the user</blockquote>
+<blockquote style="text-align:left">The Review Written by<span id="result">user</span> </blockquote>
 <p style="color:Green"><script>
-        function getInput() {
+        function getInput1() {
             let name = document.getElementById("username").value;
 
             document.getElementById("result").innerText =
@@ -135,21 +140,21 @@ th,td:hover{background-color: #b4c7ee
         }
         function username() {
         
-        document.getElementById("name1").InnerHTML=name;
+        document.getElementById("name").InnerHTML=name;
         }
     </script></p>
 <p id="result"></p>
-<blockquote>The Review Written by the <span id="name1">user</span> </blockquote>
+<blockquote>The Review Written by the <span id="result1">user</span> </blockquote>
 
 <p style="color:Green"><script>
-        function getInput() {
+        function getInput2() {
             let name = document.getElementById("username").value;
 
-            document.getElementById("result").innerText =
+            document.getElementById("result1").innerText =
                 "User " + name;
         }
     </script></p>
-<p id="result"></p>
+<p id="result1"></p>
 <button id="mail" style="border-radius:5px;"><a href="mailto:kottapalliram123@gmail.com">Send email</a></button>
 <button onclick="document.location='https://copilot.cloud.microsoft/chat/'">Copilot</button>
 
