@@ -83,8 +83,14 @@ blockquote{
 th,td:hover{background-color: #b4c7ee
 }
 
+header{
+background-color:#888;
+padding:10px ;
+text-align:center;
+color: white;
+}
 
-header, footer{
+footer{
 background-color:#888;
 padding:10px ;
 text-align:center;
